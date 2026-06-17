@@ -1,0 +1,4 @@
+*.csv
+/env
+/raw_classificacoes
+csv_cleaner.py
